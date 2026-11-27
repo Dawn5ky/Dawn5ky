@@ -4,7 +4,6 @@
 - 🌱 I’m currently learning **Kotlin**
 - 💬 Ask me about **Minecraft mechanisms and coding**
 - 📫 How to reach me: *Discord@dawn5ky*
-- ⚡ Fun fact: **CN TOP 1 BIG GOD MINECRAFT CHEATER**
 
 <br />
 <div align="center">
